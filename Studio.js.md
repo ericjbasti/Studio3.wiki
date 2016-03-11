@@ -1,0 +1,1 @@
+Studio.js (version 3) is an animation system that incorporates some game development concepts. 
